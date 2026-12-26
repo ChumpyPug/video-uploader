@@ -13,14 +13,17 @@
 <h2>What it uses</h2>
 <ul>
 <li>The connected channel's name and ID, to make sure videos go to the right channel.</li>
-<li>The ID, status and publish time of videos it uploaded.</li>
-<li>The sign-in Google gives it, which lets it upload to that channel.</li>
+<li>The ID, title, description, status and publish time of videos it uploaded.</li>
+<li>Totals for those videos, such as views, likes and average watch time. These are totals only, not information about individual viewers.</li>
+<li>The sign-in Google gives it, which lets it upload, change and replace videos on that channel.</li>
 </ul>
 <h2>Where it's kept</h2>
-<p>The sign-in is stored encrypted on the owner's computer. A record of uploaded videos (file name, video ID and publish time) is kept on that computer and in a private backup on GitHub.</p>
+<p>The sign-in is stored encrypted on the owner's computer. A record of uploaded videos (file name, video ID, publish time, changes and totals) is kept on that computer and in a private backup on GitHub.</p>
 <h2>Who it's shared with</h2>
 <p>The tool sends information to Google and YouTube to do the uploads. The upload record is backed up to the owner's private GitHub storage, and the owner uses an AI assistant to run the tool, so the assistant can see the channel's name and the record. The sign-in itself isn't shared with either one. Nothing is sold or used for ads.</p>
 <p>Video Uploader's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>What it won't do</h2>
+<p>It doesn't touch videos it didn't upload, and it never deletes a video that has gone public. Every upload, change and replacement is approved by the owner first.</p>
 <h2>How to remove access</h2>
 <p>Access can be removed at any time on <a href="https://myaccount.google.com/connections">Google's connections page</a>. The saved sign-in is deleted by deleting its file from the computer.</p>
 <h2>Other policies that apply</h2>
